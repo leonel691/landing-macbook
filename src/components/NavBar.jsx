@@ -1,9 +1,10 @@
-import { NavLinks } from './constants'
+import { NavLinks } from "../constants/index";
+
 const NavBar = () => {
     return (
         <header>
             <nav>
-                <img src="/logo.svg" alt="Apple logo" />
+                <img  src="/logo.svg" alt="Apple logo" />
 
                 <ul>
                     {NavLinks.map(({ label }) => (
@@ -14,19 +15,15 @@ const NavBar = () => {
                 </ul>
 
                 <div className="flex-center gap-3">
-
                     <button>
                         <img src="/search.svg" alt="Search" />
                     </button>
                     <button>
                         <img src="/cart.svg" alt="Cart" />
                     </button>
-
                 </div>
-
             </nav>
-        </header >
+        </header>
     )
 }
-
 export default NavBar

@@ -1,7 +1,7 @@
 const NavLinks = [
     { label: 'Store' },
     { label: 'Mac' },
-    { label: 'iphone' },
+    { label: 'Iphone' },
     { label: 'Watch' },
     { label: 'Vision' },
     { label: 'AirPods' }
